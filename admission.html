@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TARSCO - Admission | Apply Now </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo-container">
+            <div class="logo-image">
+                <img src="images/tarsco-logo.png" alt="TARSCO">
+            </div>
+            <div class="logo-text">
+                <h1>TARSCO</h1>
+                <p>Carpe Diem</p>
+            </div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" onclick="backtoApp()">Home</a></li>
+            <li><a href="#admission">Admission</a></li>
+            <li><a onclick="openTour()">Virtual Tour</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+
+    <!-- GHANA SHS ADMISSION -->
+    <section class="admission-section" id="admission">
+        <div class="admission-container">
+            <h2 class="section-title"><i class="fas fa-user-graduate"></i> Online Admission</h2>
+            <p class="section-subtitle">Join TARSCO - Apply for 2026/2027 Academic Year</p>
+            
+            <div class="admission-info">
+                <h3><i class="fas fa-info-circle"></i> Application Requirements</h3>
+                <p>Applicants must have completed Basic Education Certificate Examination (BECE) with aggregate score of 6-30. Application is FREE and done through the Ghana Computerized School Selection and Placement System (CSSPS).</p>
+            </div>
+
+            <div class="admission-form">
+                <h3 style="color: var(--yellow); text-align: center; margin-bottom: 2rem; font-size: 2rem;">Application Form</h3>
+                
+                <form id="admissionForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> First Name *</label>
+                            <input type="text" required placeholder="Enter first name">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Last Name *</label>
+                            <input type="text" required placeholder="Enter last name">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar"></i> Date of Birth *</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-venus-mars"></i> Gender *</label>
+                            <select required>
+                                <option value="">Select gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-id-card"></i> BECE Index Number *</label>
+                            <input type="text" required placeholder="0000000000" maxlength="10">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-sort-numeric-up"></i> BECE Aggregate Score *</label>
+                            <input type="number" required placeholder="6-30" min="6" max="30">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> Email Address *</label>
+                            <input type="email" required placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Phone Number *</label>
+                            <input type="tel" required placeholder="+233 XXX XXX XXX">
+                        </div>
+                        <div class="form-group full-width">
+                            <label><i class="fas fa-map-marker-alt"></i> Residential Address *</label>
+                            <input type="text" required placeholder="Enter full address">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-school"></i> Previous School *</label>
+                            <input type="text" required placeholder="Name of JHS attended">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-map"></i> Region *</label>
+                            <select required>
+                                <option value="">Select region</option>
+                                <option value="western">Western Region</option>
+                                <option value="western-north">Western North</option>
+                                <option value="central">Central</option>
+                                <option value="greater-accra">Greater Accra</option>
+                                <option value="eastern">Eastern</option>
+                                <option value="volta">Volta</option>
+                                <option value="ashanti">Ashanti</option>
+                                <option value="bono">Bono</option>
+                                <option value="northern">Northern</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width" style="margin-top: 3rem;">
+                        <label style="text-align: center; font-size: 1.5rem; margin-bottom: 2rem;">
+                            <i class="fas fa-graduation-cap"></i> Select Programme of Choice *
+                        </label>
+                        <div class="program-selection">
+                            <div class="program-card">
+                                <i class="fas fa-atom"></i>
+                                <input type="radio" name="program" id="science" value="science" required>
+                                <label for="science">General Science</label>
+                            </div>
+                            <div class="program-card">
+                                <i class="fas fa-chart-line"></i>
+                                <input type="radio" name="program" id="business" value="business">
+                                <label for="business">Business</label>
+                            </div>
+                            <div class="program-card">
+                                <i class="fas fa-book-open"></i>
+                                <input type="radio" name="program" id="arts" value="arts">
+                                <label for="arts">General Arts</label>
+                            </div>
+                            <div class="program-card">
+                                <i class="fas fa-palette"></i>
+                                <input type="radio" name="program" id="visual-arts" value="visual-arts">
+                                <label for="visual-arts">Visual Arts</label>
+                            </div>
+                            <div class="program-card">
+                                <i class="fas fa-utensils"></i>
+                                <input type="radio" name="program" id="home-econ" value="home-econ">
+                                <label for="home-econ">Home Economics</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i> Submit Application
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll Top -->
+    <div class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

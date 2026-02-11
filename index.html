@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TARSCO - Tarkwa Senior High School | Carpe Diem - Seize The Opportunity</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <!-- Nav -->
+    <nav id="navbar">
+        <div class="logo-container">
+            <div class="logo-image">
+                <img src="images/tarsco-logo.png" alt="TARSCO">
+            </div>
+            <div class="logo-text">
+                <h1>TARSCO</h1>
+                <p>Carpe Diem - Seize the Opportunity</p>
+            </div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#gallery"><i class="fas fa-images"></i> Gallery</a></li>
+            <li><a href="tour.html"><i class="fas fa-video"></i> Tour</a></li>
+            <li><a href="#stats"><i class="fas fa-chart-bar"></i> Stats</a></li>
+            <li><a href="anthem.html"><i class="fas fa-song"></i>Anthem</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            <li><a href="admission.html"><i class="fas fa-admission"></i> Admission</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Social -->
+    <div class="social-bar">
+        <a href="https://www.tiktok.com/@tarscolive" target="_blank" class="social-link"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.instagram.com/tarsco.live/" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/Tarkwa-Senior-High-TARSCO-136632226380468/" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/tarsco" target="_blank" class="social-link"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.youtube.com/@tarsco" target="_blank" class="social-link"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider" id="home">
+        <div class="slide active">
+            <img src="images/main-gate.jpg" class="slide-image">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <div class="slide-text-box">
+                    <h1 class="slide-title">WELCOME TO TARSCO</h1>
+                    <p class="slide-subtitle">Carpe Diem - Seize the Opportunity</p>
+                    <p class="slide-description">
+                        <i class="fas fa-university"></i> Est. 1961 | <i class="fas fa-award"></i> 60+ Years Excellence
+                    </p>
+                    <div class="slide-buttons">
+                        <button class="btn-hero" onclick="openAdmission()"><i class="fas fa-edit"></i> Apply Now</button>
+                        <button class="btn-hero secondary"><i class="fas fa-search"></i><a href="#programs" style="text-decoration: none; color: #000;"> Explore</a></button>
+                        <button class="btn-hero outline" onclick="window.open('https://www.tiktok.com/@tarscolive')">
+                            <i class="fab fa-tiktok"></i> Follow
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/campus-aerial.jpg" class="slide-image">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <div class="slide-text-box">
+                    <h1 class="slide-title">BEAUTIFUL CAMPUS</h1>
+                    <p class="slide-subtitle">Modern Facilities for Learning</p>
+                    <p class="slide-description">
+                        <i class="fas fa-building"></i> State-of-the-art | <i class="fas fa-tree"></i> Green Environment
+                    </p>
+                    <div class="slide-buttons">
+                        <button class="btn-hero" onclick="openTour()"><i class="fas fa-video"></i> Virtual Tour</button>
+                        <button class="btn-hero secondary" onclick="openGallery()"><i class="fas fa-images"></i> Gallery</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/graduation-ceremony.webp" class="slide-image">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <div class="slide-text-box">
+                    <h1 class="slide-title">CELEBRATING SUCCESS</h1>
+                    <p class="slide-subtitle">95% WASSCE Success Rate</p>
+                    <p class="slide-description">
+                        <i class="fas fa-graduation-cap"></i> Future Leaders | <i class="fas fa-trophy"></i> Excellence
+                    </p>
+                    <div class="slide-buttons">
+                        <button class="btn-hero"><i class="fas fa-medal"></i> Achievements</button>
+                        <button class="btn-hero secondary"><i class="fas fa-users"></i> Alumni</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/ultra-modern-pitch.webp" class="slide-image">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <div class="slide-text-box">
+                    <h1 class="slide-title">SPORTS EXCELLENCE</h1>
+                    <p class="slide-subtitle">Regional Champions</p>
+                    <p class="slide-description">
+                        <i class="fas fa-futbol"></i> Modern Facilities | <i class="fas fa-running"></i> Champions
+                    </p>
+                    <div class="slide-buttons">
+                        <button class="btn-hero"><i class="fas fa-trophy"></i> Achievements</button>
+                        <button class="btn-hero secondary"><i class="fas fa-dumbbell"></i><a href="#programs" style="text-decoration: none; color: #000;"> Programs</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/quiz-competition.jpg" class="slide-image">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <div class="slide-text-box">
+                    <h1 class="slide-title">ACADEMIC EXCELLENCE</h1>
+                    <p class="slide-subtitle">NSMQ Competitors</p>
+                    <p class="slide-description">
+                        <i class="fas fa-flask"></i> Award-Winning | <i class="fas fa-brain"></i> Brilliant Minds
+                    </p>
+                    <div class="slide-buttons">
+                        <button class="btn-hero"><i class="fas fa-book"></i> <a href="#programs" style="text-decoration: none; color: #000;"> Programs</a></button>
+                        <button class="btn-hero secondary"><i class="fas fa-star"></i> Success</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-arrow prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></div>
+        <div class="slider-arrow next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></div>
+
+        <div class="slider-nav">
+            <span class="slider-dot active" onclick="goToSlide(0)"></span>
+            <span class="slider-dot" onclick="goToSlide(1)"></span>
+            <span class="slider-dot" onclick="goToSlide(2)"></span>
+            <span class="slider-dot" onclick="goToSlide(3)"></span>
+            <span class="slider-dot" onclick="goToSlide(4)"></span>
+        </div>
+    </section>
+        <!-- Mission & Vision Wall -->
+    <section class="section" id="about">
+        <div class="mission-wall">
+            <div class="mission-content">
+                <h3><i class="fas fa-bullseye"></i> OUR MISSION & VISION</h3>
+                <p><strong style="color: #ffd700;">Mission:</strong> To be a centre of learning for total human development <br> - Providing quality and equitable secondary education with the active cooperation of stakeholders.</p>
+                <p style="margin-top: 1.5rem;"><strong style="color: #90ee90;">Vision:</strong> Creating a conducive learning environment for holistic development <br> - Improving and sustaining academic standards while ensuring moral discipline.</p>
+                <p style="margin-top: 1.5rem;"><strong style="color: #ffd700;">Core Values:</strong> Hardwork, Skills and Creativity, Moral Uprightness, Patriotism</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+        <h2 class="section-title"><i class="fas fa-images"></i> Campus Highlights</h2>
+        <p class="section-subtitle">Glimpse of our vibrant community</p>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/aggrey-sarbah-house.webp" alt="Aggrey House">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-home"></i> Aggrey & Sarbah House</h3>
+                    <p>Modern boys' dormitories</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/mighty-block.webp" alt="Academic">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-school"></i>Mighty Block</h3>
+                    <p>Academic excellence</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/campus-green.webp" alt="Campus">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-tree"></i> Green Spaces</h3>
+                    <p>Beautiful campus lawns</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/soccer-team.jpg" alt="Soccer">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-futbol"></i> Champions</h3>
+                    <p>Award-winning teams</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/students-team.jpg" alt="Students">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-users"></i> Our Pride</h3>
+                    <p>Student excellence</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/summer-hut.webp" alt="Summer Hut">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-sun"></i> Summer Hut</h3>
+                    <p>Recreation area</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        <section class="section" id="gallery">
+        <h2 class="section-title"><i class="fas fa-images"></i> Campus Gallery</h2>
+        <p class="section-subtitle">Experience TARSCO through our vibrant community</p>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/school-gate.jpg" alt="TARSCO Main Gate">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-school"></i> Main Entrance</h3>
+                    <p>The iconic yellow and green gate welcoming students to excellence since 1961</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/campus-aerial.jpg" alt="Campus Aerial View">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-map-marked-alt"></i> Campus Overview</h3>
+                    <p>Aerial view of our beautiful campus with modern facilities and green spaces</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/school-building.jpg" alt="School Building">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-building"></i> Academic Block</h3>
+                    <p>Our state-of-the-art classroom buildings equipped for modern learning</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/quiz-competition.jpg" alt="Quiz Competition">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-trophy"></i> Academic Excellence</h3>
+                    <p>TARSCO students representing at the National Science & Maths Quiz</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/students-team.jpg" alt="Student Team">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-users"></i> Our Champions</h3>
+                    <p>TARSCO team at regional competitions showcasing our academic prowess</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/soccer-team.jpg" alt="Soccer Team">
+                <div class="gallery-overlay">
+                    <h3><i class="fas fa-futbol"></i> Sports Excellence</h3>
+                    <p>Our soccer team - regional champions and consistent top performers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Programs Section -->
+    <section class="section" id="programs">
+        <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Academic Programs</h2>
+        <p class="section-subtitle">Diverse pathways to success</p>
+        <div class="programs-grid">
+            <div class="program-card">
+                <i class="program-icon fas fa-atom"></i>
+                <h3>General Science</h3>
+                <p>Mathematics, Chemistry, Physics, Biology, and Geography preparing students for medical and engineering careers.</p>
+            </div>
+            <div class="program-card">
+                <i class="program-icon fas fa-chart-line"></i>
+                <h3>Business</h3>
+                <p>Accounting, Financial Accounting, Business Management, Economics, and Mathematics developing future business leaders.</p>
+            </div>
+            <div class="program-card">
+                <i class="program-icon fas fa-palette"></i>
+                <h3>Visual Arts</h3>
+                <p>Creative programs in Graphic Design, Painting, Sculpture, and General Knowledge in Art.</p>
+            </div>
+            <div class="program-card">
+                <i class="program-icon fas fa-book-open"></i>
+                <h3>General Arts</h3>
+                <p>Economics, French, Geography, Literature-in-English, Mathematics, and Christian Religious Studies.</p>
+            </div>
+            <div class="program-card">
+                <i class="program-icon fas fa-apple-alt"></i>
+                <h3>Home Economics</h3>
+                <p>Foods and Nutrition, Clothing and Textiles, and Management in Living preparing students for various careers.</p>
+            </div>
+    </section>
+
+    <!-- Tour -->
+    <section class="tour-section" id="tour">
+        <h2 class="section-title"><i class="fas fa-video"></i> Virtual Tour</h2>
+        <p class="section-subtitle">Explore our facilities</p>
+        <div class="tour-grid">
+            <div class="tour-card">
+                <div class="tour-image">
+                    <img src="images/fabil-bolcoyer-house.webp" alt="Fabil House">
+                    <div class="tour-badge"><i class="fas fa-star"></i> Boys</div>
+                </div>
+                <div class="tour-content">
+                    <h3><i class="fas fa-building"></i> Fabil & Bolsover</h3>
+                    <p>Modern dormitories promoting excellence.</p>
+                    <button class="tour-btn" onclick="openTour()"><i class="fas fa-play-circle"></i> Tour</button>
+                </div>
+            </div>
+            <div class="tour-card">
+                <div class="tour-image">
+                    <img src="images/campus-architecture.webp" alt="Architecture">
+                    <div class="tour-badge"><i class="fas fa-landmark"></i> Modern</div>
+                </div>
+                <div class="tour-content">
+                    <h3><i class="fas fa-building"></i>  Nightingale and Yaa asantewaa </h3>
+                    <p>Modern girls domitories with vibrant colours</p>
+                    <button class="tour-btn" onclick="openTour()"><i class="fas fa-play-circle"></i> Tour</button>
+                </div>
+            </div>
+            <div class="tour-card">
+                <div class="tour-image">
+                    <img src="images/campus-grounds.webp" alt="Grounds">
+                    <div class="tour-badge"><i class="fas fa-home"></i> Campus</div>
+                </div>
+                <div class="tour-content">
+                    <h3><i class="fas fa-map"></i> Walkways</h3>
+                    <p>Landscaped grounds and study areas.</p>
+                    <button class="tour-btn" onclick="openTour()"><i class="fas fa-play-circle"></i> Tour</button>
+                </div>
+            </div>
+            <div class="tour-card">
+                <div class="tour-image">
+                    <img src="images/school-building.jpg" alt="Buildings">
+                    <div class="tour-badge"><i class="fas fa-book"></i> Learning</div>
+                </div>
+                <div class="tour-content">
+                    <h3><i class="fas fa-university"></i> Admission Block</h3>
+                    <p>Modern, vibrant admission block with flower deocrated spaces with green lawns</p></p>
+                    <button class="tour-btn" onclick="openTour()"><i class="fas fa-play-circle"></i>Tour</button>
+                </div>
+            </div>
+            <div class="tour-card">
+                <div class="tour-image">
+                    <img src="images/school-gate.jpg" alt="Gate">
+                    <div class="tour-badge"><i class="fas fa-archway"></i> Entrance</div>
+                </div>
+                <div class="tour-content">
+                    <h3><i class="fas fa-door-open"></i> Main Gate</h3>
+                    <p>Iconic yellow and green entrance.</p>
+                    <button class="tour-btn" onclick="openTour()"><i class="fas fa-play-circle"></i>Tour</button>
+                </div>
+            </div>
+            <div class="tour-card">
+                <div class="tour-image">
+                    <img src="images/mission-vision-wall.webp" alt="Mission">
+                    <div class="tour-badge"><i class="fas fa-bullseye"></i> Values</div>
+                </div>
+                <div class="tour-content">
+                    <h3><i class="fas fa-lightbulb"></i> Mission</h3>
+                    <p>Core values and vision.</p>
+                    <button class="tour-btn" onclick="openTour()"><i class="fas fa-play-circle"></i>Tour</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section" id="stats">
+        <h2 class="section-title"><i class="fas fa-chart-line"></i> Achievements</h2>
+        <p class="section-subtitle">Excellence in numbers</p>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <i class="stat-icon fas fa-users"></i>
+                <div class="stat-number">2000+</div>
+                <div class="stat-label">Students</div>
+            </div>
+            <div class="stat-card">
+                <i class="stat-icon fas fa-chalkboard-teacher"></i>
+                <div class="stat-number">150+</div>
+                <div class="stat-label">Staff</div>
+            </div>
+            <div class="stat-card">
+                <i class="stat-icon fas fa-trophy"></i>
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Success</div>
+            </div>
+            <div class="stat-card">
+                <i class="stat-icon fas fa-certificate"></i>
+                <div class="stat-number">60+</div>
+                <div class="stat-label">Years</div>
+            </div>
+            <div class="stat-card">
+                <i class="stat-icon fas fa-home"></i>
+                <div class="stat-number">8</div>
+                <div class="stat-label">Houses</div>
+            </div>
+            <div class="stat-card">
+                <i class="stat-icon fas fa-award"></i>
+                <div class="stat-number">1st</div>
+                <div class="stat-label">Science</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-school"></i> TARSCO</h3>
+                <p>Tarkwa Senior High School</p>
+                <p>Established 1961</p>
+                <p style="font-style: italic; color: #90ee90;">Carpe Diem - Seize the Opportunity</p>
+                <div class="footer-social">
+                    <a href="https://www.tiktok.com/@tarscolive" target="_blank" class="footer-social-icon" title="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.instagram.com/tarsco.live/" target="_blank" class="footer-social-icon" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/Tarkwa-Senior-High-TARSCO-136632226380468/" target="_blank" class="footer-social-icon" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://twitter.com/tarsco" target="_blank" class="footer-social-icon" title="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@tarsco" target="_blank" class="footer-social-icon" title="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3><i class="fas fa-link"></i> Quick Links</h3>
+                <div class="footer-links">
+                    <a href="#about"><i class="fas fa-chevron-right"></i> About Us</a>
+                    <a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a>
+                    <a href="#programs"><i class="fas fa-chevron-right"></i> Programs</a>
+                    <a href="#stats"><i class="fas fa-chevron-right"></i> Achievements</a>
+                    <a href="https://www.tiktok.com/@tarscolive" target="_blank"><i class="fab fa-tiktok"></i> Follow on TikTok</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3><i class="fas fa-phone"></i> Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Tarkwa-Esiama Road, Tarkwa</p>
+                <p><i class="fas fa-location-arrow"></i> Western Region, Ghana 🇬🇭</p>
+                <p><i class="fas fa-phone-alt"></i> 0312320358</p>
+                <p><i class="fas fa-mobile-alt"></i> +233 55 715 6018</p>
+                <p><i class="fas fa-envelope"></i> info@tarsco.edu.gh</p>
+            </div>
+            <div class="footer-section">
+                <h3><i class="fas fa-info-circle"></i> About</h3>
+                <p><i class="fas fa-calendar"></i> Founded: 1961</p>
+                <p><i class="fas fa-user-tie"></i> Founder: Dr. Kwame Nkrumah</p>
+                <p><i class="fas fa-landmark"></i> Near: University of Mines & Tech</p>
+                <p><i class="fas fa-graduation-cap"></i> Type: Co-educational Boarding</p>
+                <p><i class="fas fa-star"></i> Known for: Academic Excellence</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tarkwa Senior High School (TARSCO). All rights reserved. | Designed Boatek Labs</p>
+            <p>Follow us: <a href="https://www.tiktok.com/@tarscolive" target="_blank" style="color: #ffd700;">@tarscolive</a> | 
+            <a href="https://www.instagram.com/tarsco.live/" target="_blank" style="color: #ffd700;">@tarsco.live</a></p>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <div class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
